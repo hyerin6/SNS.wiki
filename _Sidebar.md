@@ -1,9 +1,12 @@
-[1) Features](https://github.com/hyerin6/SNS/wiki/1)-Features)
+# SNS PROJECT
 
-[2) Issue](https://github.com/hyerin6/SNS/wiki/2)-Issue)
 
-[3) ERD](https://github.com/hyerin6/SNS/wiki/3)-ERD)
+[1) 구현 기능](https://github.com/hyerin6/SNS/wiki/Features)
 
-[4) Technology](https://github.com/hyerin6/SNS/wiki/4)-Technology)
+[2) Issue 해결 포스팅](https://github.com/hyerin6/SNS/wiki/Issue)
 
-[5) Prototype & YouTube](https://github.com/hyerin6/SNS/wiki/5)-Prototype-&-YouTube)
+[3) DB 설계: ERD](https://github.com/hyerin6/SNS/wiki/ERD)
+
+[4) Technology](https://github.com/hyerin6/SNS/wiki/Technology)
+
+[5) Prototype & YouTube](https://github.com/hyerin6/SNS/wiki/Prototype-&-YouTube)

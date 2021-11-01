@@ -44,3 +44,4 @@
 
 ### [엘라스틱서치 부분 검색 기능 개발](https://hyerin6.github.io/2021-10-08/es-search/)
 
+### [Jenkins CI/CD](https://hyerin6.github.io/2021-10-20/jenkins/)  

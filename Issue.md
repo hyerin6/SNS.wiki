@@ -1,4 +1,8 @@
+<br />
+
 프로젝트 기능 구현 & 트러블 슈팅 내용을 정리한 블로그 포스팅입니다. 
+
+<br />
 
 ### [DBSchema 사용하기](https://hyerin6.github.io/2021-07-31/dbschema/)
 
@@ -44,4 +48,8 @@
 
 ### [엘라스틱서치 부분 검색 기능 개발](https://hyerin6.github.io/2021-10-08/es-search/)
 
-### [Jenkins CI/CD](https://hyerin6.github.io/2021-10-20/jenkins/)  
+### [Jenkins CI/CD](https://hyerin6.github.io/2021-10-20/jenkins/) 
+
+### [Template Engine: Spring boot Thymeleaf](https://hyerin6.github.io/2021-11-02/Thymeleaf/)  
+
+<br />

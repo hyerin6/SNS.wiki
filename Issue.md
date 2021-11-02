@@ -50,6 +50,6 @@
 
 ### [Jenkins CI/CD](https://hyerin6.github.io/2021-10-20/jenkins/) 
 
-### [Template Engine: Spring boot Thymeleaf](https://hyerin6.github.io/2021-11-02/Thymeleaf/)  
+### [Template Engine & JAR vs. WAR](https://hyerin6.github.io/2021-11-02/Thymeleaf/)  
 
 <br />

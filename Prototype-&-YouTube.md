@@ -3,9 +3,14 @@ Rest API 개발에 집중하기 위해 프론트 부분은
 
 <br />
 
-### Prototype
-
-
 ### [:movie_camera: YouTube](https://youtu.be/EyKL24FIm0U)
 
 <br />
+
+### Prototype
+
+![스크린샷 2021-11-12 오후 10 29 52](https://user-images.githubusercontent.com/33855307/141474999-3121e79b-af36-45b7-82b9-21f773ecdb29.png)
+![스크린샷 2021-11-12 오후 10 30 01](https://user-images.githubusercontent.com/33855307/141475004-9bf0288b-c784-4c83-bd8a-6af5445b2d95.png)
+![스크린샷 2021-11-12 오후 10 30 07](https://user-images.githubusercontent.com/33855307/141475006-d790038b-1976-4b7b-8b68-5d18732e5112.png)
+
+<br />  

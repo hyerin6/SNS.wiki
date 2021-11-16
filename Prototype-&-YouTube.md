@@ -15,7 +15,7 @@ Rest API 개발에 집중하기 위해 프론트 부분은
 
 <br />  
 
-다음은 서버에서 회원가입 & 로그인 절차를 이해하고 accesstoken을 얻기 위해 만든 프론트 화면이다. 
+다음은 서버에서 회원가입 & 로그인 절차를 이해하고 accesstoken을 얻기 위해 만든 view 입니다.  
 
 ![KakaoTalk_Photo_2021-11-14-14-51-16](https://user-images.githubusercontent.com/33855307/141669375-02476d77-8747-4504-844d-476656860e43.jpeg)
 

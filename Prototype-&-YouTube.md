@@ -3,7 +3,7 @@ Rest API 개발에 집중하기 위해 프론트 부분은
 
 <br />
 
-### [:movie_camera: YouTube](https://youtu.be/EyKL24FIm0U)
+### [:movie_camera: YouTube Video 보러가기](https://youtu.be/EyKL24FIm0U)
 
 <br />
 

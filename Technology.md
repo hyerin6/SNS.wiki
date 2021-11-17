@@ -6,10 +6,21 @@
 
 <br /> 
 
-
 ## Build: Gradle   
 <https://gradle.org/maven-vs-gradle/>
 
-
-
 <br /> 
+
+## Enviroment
+#### 📌 Java11
+#### 📌 Spring boot 
+#### 📌 Spring Data JPA
+#### 📌 Spring Data JDBC
+#### 📌 MySQL
+#### 📌 Redis
+#### 📌 H2 Database 
+#### 📌 JUnit5
+#### 📌 ELK
+#### 📌 jackson-databind
+#### 📌 Spring Cloud Starter aws
+#### 📌 Spring Boot Starter amqp

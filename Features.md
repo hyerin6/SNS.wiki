@@ -11,7 +11,8 @@
 
 (4) JWT Refresh Token은 Redis에 저장되고 JWT Access Token은 client에 전달됩니다. 
 
-(5) 사용자는 요청마다 JWT Access Token을 헤더에 담아 요청하고 서버는 `JwtInterceptor`에서 Access Token과 Redis의 Refresh Token 값을 검증합니다.
+(5) 사용자는 요청마다 JWT Access Token을 헤더에 담아 요청하고 서버는         
+`JwtInterceptor`에서 Access Token과 Redis의 Refresh Token 값을 검증합니다.          
 
 (6) 검증 실패, 유효 시간 만료, 미가입 사용자는 로그인 view로 redirect 됩니다. 
 

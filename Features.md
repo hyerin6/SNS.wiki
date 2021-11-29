@@ -4,7 +4,8 @@
 
 (1) 사용자가 `카카오 로그인`하면 SNS 서비스에 가입/로그인을 시작할 수 있습니다. 
 
-(2) Authorization code가 요청되고 사용자가 카카오에 인증되면 콜백 URL로 Authorization code가 전달되면 Access Token을 발급받습니다.  
+(2) Authorization code가 요청되고     
+사용자가 카카오에 인증되면 콜백 URL로 Authorization code가 전달되면 Access Token을 발급받습니다.     
  
 (3) Access Token으로 사용자 정보를 확인하고 서버에서 JWT Token을 발급합니다. 
 
